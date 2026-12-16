@@ -1,0 +1,6 @@
+surname = "Хачатрян"
+glas = "аеёиоуыэюяАЕЁИОУЫЭЮЯ"
+count = sum(1 for letter in surname if letter in glas)
+result = (count * 15) % 17
+print("Количество гласных:", count)
+print("Результат:", result)
