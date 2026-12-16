@@ -1,0 +1,3 @@
+familia="Хачатрян"
+a=familia.count("а")+familia.count("я")
+print((a*15)%17)
