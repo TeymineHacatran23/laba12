@@ -1,0 +1,8 @@
+krt = [("Еда", 500), ("Одежда", 2000), ("Еда", 300), ("Техника", 5000),("Одежда", 1500), ("Еда", 700)]
+result = {}
+for category, price in krt:
+    if category in result:
+        result[category] += price
+    else:
+        result[category] = price
+print(result)
